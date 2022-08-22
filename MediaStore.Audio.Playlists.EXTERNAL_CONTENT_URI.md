@@ -1,47 +1,47 @@
-"is_favorite" -> "0"
-"artist" -> null
-"owner_package_name" -> null
-"year" -> null
-"volume_name" -> "external_primary"
-"bitrate" -> null
-"title" -> "最近追加"
-"document_id" -> null
-"resolution" -> null
-"duration" -> null
-"_size" -> "14449"
-"bucket_id" -> "82896267"
-"datetaken" -> null
-"generation_added" -> "1000160"
-"album_artist" -> null
-"original_document_id" -> null
-"is_trashed" -> "0"
-"genre" -> null
-"xmp" -> null
-"generation_modified" -> "1000160"
-"height" -> null
-"bucket_display_name" -> "Music"
-"_data" -> "/storage/emulated/0/Music/最近追加.m3u"
-"orientation" -> null
-"disc_number" -> null
-"is_drm" -> "0"
-"_display_name" -> "最近追加.m3u"
-"author" -> null
-"composer" -> null
-"album" -> null
-"num_tracks" -> null
-"capture_framerate" -> null
-"date_added" -> "1659254880"
-"instance_id" -> null
-"date_modified" -> "1656773613"
-"compilation" -> null
-"mime_type" -> "audio/x-mpegurl"
-"group_id" -> null
-"is_download" -> "0"
-"name" -> "最近追加"
-"width" -> null
-"date_expires" -> null
-"writer" -> null
-"_id" -> "12952"
-"relative_path" -> "Music/"
-"cd_track_number" -> null
-"is_pending" -> "0"
+* "is_favorite" -> "0"
+* "artist" -> null
+* "owner_package_name" -> null
+* "year" -> null
+* "volume_name" -> "external_primary"
+* "bitrate" -> null
+* "title" -> "最近追加"
+* "document_id" -> null
+* "resolution" -> null
+* "duration" -> null
+* "_size" -> "14449"
+* "bucket_id" -> "82896267"
+* "datetaken" -> null
+* "generation_added" -> "1000160"
+* "album_artist" -> null
+* "original_document_id" -> null
+* "is_trashed" -> "0"
+* "genre" -> null
+* "xmp" -> null
+* "generation_modified" -> "1000160"
+* "height" -> null
+* "bucket_display_name" -> "Music"
+* "_data" -> "/storage/emulated/0/Music/最近追加.m3u"
+* "orientation" -> null
+* "disc_number" -> null
+* "is_drm" -> "0"
+* "_display_name" -> "最近追加.m3u"
+* "author" -> null
+* "composer" -> null
+* "album" -> null
+* "num_tracks" -> null
+* "capture_framerate" -> null
+* "date_added" -> "1659254880"
+* "instance_id" -> null
+* "date_modified" -> "1656773613"
+* "compilation" -> null
+* "mime_type" -> "audio/x-mpegurl"
+* "group_id" -> null
+* "is_download" -> "0"
+* "name" -> "最近追加"
+* "width" -> null
+* "date_expires" -> null
+* "writer" -> null
+* "_id" -> "12952"
+* "relative_path" -> "Music/"
+* "cd_track_number" -> null
+* "is_pending" -> "0"
